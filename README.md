@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <img src="./profile/badge-kotlin.svg" alt="Kotlin" height="28" />
+  <img src="./profile/badge-java.svg" alt="Java" height="28" />
+  <img src="./profile/badge-spring-boot.svg" alt="Spring Boot" height="28" />
+</p>
+
+<p align="center">
   <a href="https://havefunatcode.github.io/">Portfolio</a> ·
   <a href="https://github.com/pulls?q=is%3Apr+author%3Ahavefunatcode+is%3Apublic">All pull requests</a>
 </p>
@@ -16,10 +22,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
     <img src="./profile/stats-light.svg" alt="GitHub activity stats" height="165" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
-    <img src="./profile/top-langs-light.svg" alt="Most used languages" height="165" />
   </picture>
 </p>
 
