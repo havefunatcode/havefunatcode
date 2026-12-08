@@ -34,6 +34,7 @@
 
 | Project | Pull request |
 | --- | --- |
+| [apache/pinot](https://github.com/apache/pinot) | [Allow pushing deep store segments without archive extension (#20160)](https://github.com/apache/pinot/pull/20160) |
 | [apache/druid](https://github.com/apache/druid) | [Reject CAST of a literal in table function arguments (#20911)](https://github.com/apache/druid/pull/20911) |
 | [apache/druid](https://github.com/apache/druid) | [Reject non-numeric string literals in SUM, AVG and other numeric aggregators (#20845)](https://github.com/apache/druid/pull/20845) |
 | [apache/druid](https://github.com/apache/druid) | [Validate the first operand of quantile aggregators (#20782)](https://github.com/apache/druid/pull/20782) |
