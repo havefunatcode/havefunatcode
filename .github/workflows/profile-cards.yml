@@ -28,7 +28,7 @@ jobs:
 
       # Third-party actions are pinned to a commit SHA (they receive a repo token).
       - name: Stats card (light)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&hide=stars&hide_rank=true&hide_border=true&disable_animations=true&theme=default&bg_color=00000000
@@ -37,7 +37,7 @@ jobs:
           fail_on_error: true
 
       - name: Stats card (dark)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&hide=stars&hide_rank=true&hide_border=true&disable_animations=true&theme=github_dark&bg_color=00000000
